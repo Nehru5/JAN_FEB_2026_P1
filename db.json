@@ -1,21 +1,4 @@
 {
-  "users": [
-    {
-      "name": "Kiran",
-      "email": "Kiran@gmail.com",
-      "mobile": "987879878",
-      "department": "CSE",
-      "course": "PFS",
-      "id": "pwE2al3rWjI"
-    },
-    {
-      "name": "Kiran",
-      "email": "Kiran@gmail.com",
-      "mobile": "987879878",
-      "department": "CSE",
-      "course": "PFS",
-      "id": "oeqQRthW-FE"
-    }
-  ],
+  "users": [],
   "$schema": "./node_modules/json-server/schema.json"
 }

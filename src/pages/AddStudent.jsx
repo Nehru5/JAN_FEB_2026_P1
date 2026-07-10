@@ -2,12 +2,15 @@ import React,{useState} from 'react'
 import Navbar from '../components/Navbar'
 import axios from 'axios'
 import { toast } from 'react-toastify'
+import {useNavigate} from "react-router-dom"
 const AddStudent = () => {
   const [name,setName] = useState("")
   const [email, setEmail] = useState("")
   const [mobile, setMobile] = useState("")
   const [department, setDepartment] = useState("")
   const [course, setCourse] = useState("")
+
+  const navigate = useNavigate()
   function handleForm(e){
       e.preventDefault()
       const data = {name,email,mobile,department,course}
@@ -19,6 +22,7 @@ const AddStudent = () => {
         setMobile("")
         setDepartment("")
         setCourse("")
+        navigate("/viewstudent")
       })
       .catch((err)=>{
             toast.error("Failed to Add")

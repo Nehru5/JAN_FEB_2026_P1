@@ -2,6 +2,7 @@ import React from 'react'
 import Home from './pages/Home'
 import AddStudent from './pages/AddStudent'
 import ViewStudent from './pages/ViewStudent'
+import UpdateStudent from './pages/UpdateStudent'
 import { Routes, Route } from 'react-router-dom'
 const App = () => {
   return (
@@ -10,6 +11,7 @@ const App = () => {
         <Route path='/' element={<Home/>}/>
         <Route path='/addstudent' element={<AddStudent/>}/>
         <Route path='/viewstudent' element={<ViewStudent/>}/>
+        <Route path='/updatestudent/:id' element={<UpdateStudent/>}/>
       </Routes>
     </>
   )
